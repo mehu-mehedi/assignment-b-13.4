@@ -47,29 +47,36 @@
                 <button onclick="toggleStyle('interview-btn')" id="interview-btn" class=" font-semibold text-xs bg-white px-9 py-2.5 rounded-lg">Interview</button></a>
                 <button onclick="toggleStyle('rejected-btn')" id="rejected-btn" class=" font-semibold text-xs bg-white px-9 py-2.5 rounded-lg">Rejected</i></button>
             </div>
+            <!-- filter card -->
+            <section id="filter-section" class="hidden">
+
+            </section>
+            <section id="">
+
+            </section>
             <div id="all-card" class="space-y-4 mb-32">
                 <!-- card one -->
                 <div class="card bg-white rounded-lg p-6">
                 <div class="flex justify-between items-center mb-5">
                     <div class="flex flex-col gap-1">
-                        <h2 class="text-black font-semibold text-lg">Mobile First Corp</h2>
-                        <h4 class="text-[#64748B] font-normal text-base">React Native Developer</h4>
+                        <h2 class="title text-black font-semibold text-lg">Mobile First Corp</h2>
+                        <h4 class="sub-title text-[#64748B] font-normal text-base">React Native Developer</h4>
                     </div>
                     <div class="rounded-full border-2 border-[#E6E7E9] p-2">
                         <i class="fa-regular fa-trash-can"></i>
                     </div>
                 </div> 
-                <h3 class="text-[#64748B] font-normal text-sm mb-5">Remote • Full-time • $130,000-$175,000</h3>
+                <h3 class="salary text-[#64748B] font-normal text-sm mb-5">Remote • Full-time • $130,000-$175,000</h3>
                 <div>
-                    <button class="text-black font-semibold text-sm bg-blue-100 px-6 py-2.5 rounded-lg mb-2">NOT APPLIED</button>
-                    <h3 class="text-sm font-normal text-[#323B49] mb-5">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</h3>
+                    <button class="btn text-black font-semibold text-sm bg-blue-100 px-6 py-2.5 rounded-lg mb-2">NOT APPLIED</button>
+                    <h3 class="describe text-sm font-normal text-[#323B49] mb-5">Build cross-platform mobile applications using React Native. Work on products used by millions of users worldwide.</h3>
                 </div>
                 <div class="flex gap-2">
                     <div>
-                        <button class="text-[#10B981] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#10B981]">INTERVIEW</button>
+                        <button class="interview-button text-[#10B981] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#10B981]">INTERVIEW</button>
                     </div>
                     <div>
-                        <button class="text-[#EF4444] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#EF4444]">REJECTED</button>
+                        <button class="rejected-button text-[#EF4444] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#EF4444]">REJECTED</button>
                     </div>
                 </div>
 
@@ -78,24 +85,24 @@
                 <div class="card bg-white rounded-lg p-6">
                 <div class="flex justify-between items-center mb-5">
                     <div class="flex flex-col gap-1">
-                        <h2 class="text-black font-semibold text-lg">WebFlow Agency</h2>
-                        <h4 class="text-[#64748B] font-normal text-base">Web Designer & Developer</h4>
+                        <h2 class="title text-black font-semibold text-lg">WebFlow Agency</h2>
+                        <h4 class="sub-title text-[#64748B] font-normal text-base">Web Designer & Developer</h4>
                     </div>
                     <div class="rounded-full border-2 border-[#E6E7E9] p-2">
                         <i class="fa-regular fa-trash-can"></i>
                     </div>
                 </div> 
-                <h3 class="text-[#64748B] font-normal text-sm mb-5">Los Angeles,CA • Part-time • $80,000-$120,000</h3>
+                <h3 class="salary text-[#64748B] font-normal text-sm mb-5">Los Angeles,CA • Part-time • $80,000-$120,000</h3>
                 <div>
-                    <button class="text-black font-semibold text-sm bg-blue-100 px-6 py-2.5 rounded-lg mb-2">NOT APPLIED</button>
-                    <h3 class="text-sm font-normal text-[#323B49] mb-5">Create stunning web experiences for high-profile clients. Must have portfolio and experience with modern web design trends.</h3>
+                    <button class="btn text-black font-semibold text-sm bg-blue-100 px-6 py-2.5 rounded-lg mb-2">NOT APPLIED</button>
+                    <h3 class="describe text-sm font-normal text-[#323B49] mb-5">Create stunning web experiences for high-profile clients. Must have portfolio and experience with modern web design trends.</h3>
                 </div>
                 <div class="flex gap-2">
                     <div>
-                        <button class="text-[#10B981] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#10B981]">INTERVIEW</button>
+                        <button class="interview-button text-[#10B981] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#10B981]">INTERVIEW</button>
                     </div>
                     <div>
-                        <button class="text-[#EF4444] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#EF4444]">REJECTED</button>
+                        <button class="rejected-button text-[#EF4444] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#EF4444]">REJECTED</button>
                     </div>
                 </div>
                 </div>
@@ -117,10 +124,10 @@
                 </div>
                 <div class="flex gap-2">
                     <div>
-                        <button class="text-[#10B981] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#10B981]">INTERVIEW</button>
+                        <button class="interview-button text-[#10B981] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#10B981]">INTERVIEW</button>
                     </div>
                     <div>
-                        <button class="text-[#EF4444] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#EF4444]">REJECTED</button>
+                        <button class="rejected-button text-[#EF4444] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#EF4444]">REJECTED</button>
                     </div>
                 </div>
                 </div>
@@ -142,10 +149,10 @@
                 </div>
                 <div class="flex gap-2">
                     <div>
-                        <button class="text-[#10B981] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#10B981]">INTERVIEW</button>
+                        <button class="interview-button text-[#10B981] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#10B981]">INTERVIEW</button>
                     </div>
                     <div>
-                        <button class="text-[#EF4444] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#EF4444]">REJECTED</button>
+                        <button class="rejected-button text-[#EF4444] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#EF4444]">REJECTED</button>
                     </div>
                 </div>
                 </div>
@@ -167,10 +174,10 @@
                 </div>
                 <div class="flex gap-2">
                     <div>
-                        <button class="text-[#10B981] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#10B981]">INTERVIEW</button>
+                        <button class="interview-button text-[#10B981] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#10B981]">INTERVIEW</button>
                     </div>
                     <div>
-                        <button class="text-[#EF4444] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#EF4444]">REJECTED</button>
+                        <button class="rejected-button text-[#EF4444] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#EF4444]">REJECTED</button>
                     </div>
                 </div>
                 </div>
@@ -192,10 +199,10 @@
                 </div>
                 <div class="flex gap-2">
                     <div>
-                        <button class="text-[#10B981] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#10B981]">INTERVIEW</button>
+                        <button class="interview-button text-[#10B981] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#10B981]">INTERVIEW</button>
                     </div>
                     <div>
-                        <button class="text-[#EF4444] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#EF4444]">REJECTED</button>
+                        <button class="rejected-button text-[#EF4444] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#EF4444]">REJECTED</button>
                     </div>
                 </div>
                 </div>
@@ -217,10 +224,10 @@
                 </div>
                 <div class="flex gap-2">
                     <div>
-                        <button class="text-[#10B981] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#10B981]">INTERVIEW</button>
+                        <button class="interview-button text-[#10B981] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#10B981]">INTERVIEW</button>
                     </div>
                     <div>
-                        <button class="text-[#EF4444] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#EF4444]">REJECTED</button>
+                        <button class="rejected-button text-[#EF4444] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#EF4444]">REJECTED</button>
                     </div>
                 </div>
                 </div>
@@ -242,10 +249,10 @@
                 </div>
                 <div class="flex gap-2">
                     <div>
-                        <button class="text-[#10B981] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#10B981]">INTERVIEW</button>
+                        <button class="interview-button text-[#10B981] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#10B981]">INTERVIEW</button>
                     </div>
                     <div>
-                        <button class="text-[#EF4444] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#EF4444]">REJECTED</button>
+                        <button class="rejected-button text-[#EF4444] font-semibold text-sm px-4 py-2.5 rounded-lg border-2 border-[#EF4444]">REJECTED</button>
                     </div>
                 </div>
                 </div>
