@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Tracker</title><!-- Google font -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <!-- font-awesome cdn -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Tailwind css -->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- link css -->
+     <link rel="stylesheet" href="css/style.css">
+    <!-- link favicon -->
+     <link rel="shortcut icon" href="./images/job.jpg" type="image/x-icon">
+
+</head>
+<body class="max-w-[1110px] mx-auto bg-[#F1F2F4]">
+    <main><div class="mt-20">
+            <h1 class="job-title font-bold text-3xl text-black mb-5">Job Application Tracker</h1>
+            <div class="job-container grid grid-cols-1 sm:grid-cols-1 md:grid-cols-3 gap-3">
+                <div class="card  py-5 px-5 rounded-lg bg-white w-[359px] mb-5 flex flex-col gap-2">
+                    <h2 class="text-[#323B49] text-base font-medium">Total</h2>
+                    <h4 id="total" class="text-black font-bold text-2xl">0</h4>
+                </div>
+                <div class="card  py-5 px-5 rounded-lg bg-white w-[359px] mb-5 flex flex-col gap-2">
+                    <h2 class="text-[#323B49] text-base font-medium">Interview</h2>
+                    <h4 id="interview" class="text-green-600 font-bold text-2xl">0</h4>
+                </div>
+                <div class="card  py-5 px-5 rounded-lg bg-white w-[359px] mb-5 flex flex-col gap-2">
+                    <h2 class="text-[#323B49] text-base font-medium">Rejected</h2>
+                    <h4 id="rejected" class="text-red-600 font-bold text-2xl">0</h4>
+                </div>
+            </div>
+            <hr class="h-0.5 bg-[#E6E7E9] border-0 mb-5">
+        </div>
+
+        <div>
+            <div class="flex justify-between mb-6">
+                <h1 class="font-semibold text-black text-xl">Available Jobs</h1>
+                <h3 class="font-medium text-base text-[#64748B]">0 jobs</h3>
+            </div>
+            <div class="space-x-2 mb-4">
+                <a href="index.html"><button class="text-black font-semibold text-xs bg-white px-9 py-2.5 rounded-lg">All</button></a>
+                <a href="interview.html"><button class="text-white font-semibold text-xs bg-blue-400 px-9 py-2.5 rounded-lg">Interview</button></a>
+                <a href="rejected.html"><button class="text-black font-semibold text-xs bg-white px-9 py-2.5 rounded-lg">Rejected</i></button></a>
+            </div>
+            <div class="card bg-white rounded-lg py-[111px] flex flex-col justify-center items-center">
+                <div>
+                    <img src="./images/jobs.png" alt="">
+                </div>
+                <h1 class="font-semibold text-black text-2xl">No jobs available</h1>
+                <h3 class="font-normal text-[#64748B] text-base">Check back soon for new job opportunities</h3>
+
+            </div>
+        </div>
+
+    </main>
+    
+</body>
+</html>

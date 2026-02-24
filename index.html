@@ -18,21 +18,21 @@
      <link rel="shortcut icon" href="./images/job.jpg" type="image/x-icon">
 </head>
 <body class="max-w-[1110px] mx-auto bg-[#F1F2F4]">
-    <main>
-        <div class="mt-14">
+    <main id="main">
+        <div class="mt-20">
             <h1 class="job-title font-bold text-3xl text-black mb-5">Job Application Tracker</h1>
             <div class="job-container grid grid-cols-1 sm:grid-cols-1 md:grid-cols-3 gap-3">
                 <div class="card  py-5 px-5 rounded-lg bg-white w-[359px] mb-5 flex flex-col gap-2">
                     <h2 class="text-[#323B49] text-base font-medium">Total</h2>
-                    <h4 class="text-black font-bold text-2xl">8</h4>
+                    <h4 id="total" class="text-black font-bold text-2xl">0</h4>
                 </div>
                 <div class="card  py-5 px-5 rounded-lg bg-white w-[359px] mb-5 flex flex-col gap-2">
                     <h2 class="text-[#323B49] text-base font-medium">Interview</h2>
-                    <h4 class="text-green-600 font-bold text-2xl">0</h4>
+                    <h4 id="interview" class="text-green-600 font-bold text-2xl">0</h4>
                 </div>
                 <div class="card  py-5 px-5 rounded-lg bg-white w-[359px] mb-5 flex flex-col gap-2">
                     <h2 class="text-[#323B49] text-base font-medium">Rejected</h2>
-                    <h4 class="text-red-600 font-bold text-2xl">0</h4>
+                    <h4 id="rejected" class="text-red-600 font-bold text-2xl">0</h4>
                 </div>
             </div>
             <hr class="h-0.5 bg-[#E6E7E9] border-0 mb-5">
@@ -40,14 +40,14 @@
         <section>
             <div class="flex justify-between mb-6">
                 <h1 class="font-semibold text-black text-xl">Available Jobs</h1>
-                <h3 class="font-medium text-base text-[#64748B]">8 jobs</h3>
+                <h3 id="job-count" class="font-medium text-base text-[#64748B]">0 jobs</h3>
             </div>
             <div class="space-x-2 mb-4">
-                <button class="text-white font-semibold text-xs bg-blue-400 px-9 py-2.5 rounded-lg">All</button>
-                <button class="text-black font-semibold text-xs bg-white px-9 py-2.5 rounded-lg">Interview</button>
-                <button class="text-black font-semibold text-xs bg-white px-9 py-2.5 rounded-lg">Rejected</i></button>
+                <button onclick="toggleStyle('all-btn')" id="all-btn" class="text-white font-semibold text-xs bg-blue-400 px-9 py-2.5 rounded-lg">All</button>
+                <button onclick="toggleStyle('interview-btn')" id="interview-btn" class=" font-semibold text-xs bg-white px-9 py-2.5 rounded-lg">Interview</button></a>
+                <button onclick="toggleStyle('rejected-btn')" id="rejected-btn" class=" font-semibold text-xs bg-white px-9 py-2.5 rounded-lg">Rejected</i></button>
             </div>
-            <div class="space-y-4 mb-32">
+            <div id="all-card" class="space-y-4 mb-32">
                 <!-- card one -->
                 <div class="card bg-white rounded-lg p-6">
                 <div class="flex justify-between items-center mb-5">
@@ -257,6 +257,6 @@
 
     </main>
     
-    
+    <script src="./js/script.js"></script>
 </body>
 </html>
